@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SkyHire | Student Placement Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky sky1"></div><div class="sky sky2"></div><div class="cloud cloud1"></div><div class="cloud cloud2"></div>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">S</div><div><b>SkyHire</b><small>Placement Portal</small></div></div>
+  <div class="profile-mini"><div class="avatar">RS</div><div><b>Ravi Sharma</b><small>Placement Candidate</small></div><span>✓</span></div>
+  <nav>
+    <div class="nav-label">STUDENT</div>
+    <button class="nav active" data-page="dashboard">⌂ <span>Dashboard</span></button>
+    <button class="nav" data-page="opportunities">✦ <span>Jobs & Internships</span><em id="jobCount">8</em></button>
+    <button class="nav" data-page="applications">▣ <span>My Applications</span></button>
+    <button class="nav" data-page="profile">♙ <span>My Profile</span></button>
+    <button class="nav" data-page="resume">▤ <span>Resume & Skills</span></button>
+    <div class="nav-label">PLACEMENT CELL</div>
+    <button class="nav" data-page="eligibility">✓ <span>Eligibility Check</span></button>
+    <button class="nav" data-page="admin">◈ <span>Coordinator Dashboard</span></button>
+    <button class="nav" data-page="reports">◒ <span>Reports</span></button>
+    <button class="nav" data-page="settings">⚙ <span>Settings</span></button>
+  </nav>
+  <div class="side-bottom"><div class="status-dot"></div><div><b>Placement Drive</b><small>2026 Season · Active</small></div></div>
+</aside>
+<main>
+<header class="topbar">
+ <div class="top-left"><button class="menu" id="menuBtn">☰</button><div><h1 id="pageTitle">Placement Dashboard</h1><p id="pageSub">Build your profile. Discover your opportunity.</p></div></div>
+ <div class="actions"><button class="icon" id="theme">☾</button><button class="icon notify" id="bell">🔔<i>4</i></button><div class="user-chip"><div class="mini">RS</div><span>Ravi</span>⌄</div></div>
+</header>
+<section class="content" id="content"></section>
+</main>
+</div>
+<div class="backdrop" id="backdrop"><div class="modal" id="modal"></div></div>
+<div class="toasts" id="toasts"></div>
+<script src="script.js"></script>
+</body>
+</html>
